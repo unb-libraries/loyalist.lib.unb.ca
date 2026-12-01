@@ -2,6 +2,6 @@
 #record-note {
     --bs-alert-border-radius: 0;
     background-color: $focus-within-bg-color;
-    border-left: calc($spacer * 0.2) solid $warning;
+    border-left: calc($spacer * 0.35) solid var(--bs-warning);
     font-size: smaller;
 }

@@ -1,6 +1,6 @@
 _core:
   default_config_hash: iEqfsY3NCYdxBTF8YdyhDbgPo9BC6xaHaMoXOU0dQBk
-extraction_method: pdftotext
+extraction_method: pdftotext_extractor
 tika_extractor_configuration:
   java_path: java
   tika_path: ''

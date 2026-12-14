@@ -7,7 +7,7 @@ dependencies:
     - filter.format.wysiwyg
     - node.type.loyalist_record
   module:
-    - text
+    - text_with_summary
 id: node.loyalist_record.body
 field_name: body
 entity_type: node

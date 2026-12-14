@@ -9,7 +9,7 @@ dependencies:
     - field.field.node.blog_post.field_post_categories
     - node.type.blog_post
   module:
-    - text
+    - text_with_summary
     - user
 _core:
   default_config_hash: Q9cg9KqEYuGK58KK0wphK_0JF_EvIks7j7WkuL8xC4g

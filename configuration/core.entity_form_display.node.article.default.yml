@@ -8,7 +8,7 @@ dependencies:
   module:
     - path
     - scheduler
-    - text
+    - text_with_summary
 id: node.article.default
 targetEntityType: node
 bundle: article

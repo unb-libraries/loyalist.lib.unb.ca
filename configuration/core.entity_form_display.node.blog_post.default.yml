@@ -12,7 +12,7 @@ dependencies:
     - comment
     - path
     - scheduler
-    - text
+    - text_with_summary
 _core:
   default_config_hash: 0ThS2gDcb78ZIPFZv1gRW44jZqezcVMyiXzx1-VwViY
 id: node.blog_post.default

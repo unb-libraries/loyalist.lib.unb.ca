@@ -7,7 +7,7 @@ dependencies:
     - filter.format.wysiwyg
     - node.type.blog_post
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: K2j9z4_sF_DGVrRZ3u46FwKVVpzND5zN1ttixL8epVc
 id: node.blog_post.body

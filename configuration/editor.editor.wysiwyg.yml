@@ -12,6 +12,7 @@ settings:
   toolbar:
     items:
       - sourceEditing
+      - '|'
       - heading
       - bold
       - italic
@@ -58,17 +59,20 @@ settings:
         - '<a id tabindex target title aria-controls aria-expanded aria-selected hreflang data-entity-substitution data-entity-type data-entity-uuid data-toggle role class>'
         - '<address class>'
         - '<blockquote cite class>'
-        - '<q lang class>'
         - '<button aria-controls aria-expanded aria-haspopup aria-label aria-pressed data-bs-toggle data-dismiss data-reference data-target data-toggle type id class>'
         - '<caption class>'
         - '<cite>'
-        - '<div aria-labelledby aria-modal data-ch-id data-ch-days data-ch-date data-ch-format-time data-ch-format-date data-parent lang role tabindex id class>'
+        - '<col width>'
+        - '<colgroup>'
         - '<dd id class>'
+        - '<div aria-labelledby aria-modal data-ch-id data-ch-days data-ch-date data-ch-format-time data-ch-format-date data-parent lang role tabindex id class>'
         - '<dl id class>'
+        - '<drupal-entity alt class data-entity-type data-entity-uuid data-entity-embed-display data-entity-embed-display-settings data-align data-caption data-embed-button data-langcode title>'
+        - '<drupal-media class title>'
         - '<dt id class>'
         - '<em class>'
-        - '<figure class>'
         - '<figcaption class>'
+        - '<figure class>'
         - '<h2 id class>'
         - '<h3 id class>'
         - '<h4 id class>'
@@ -83,11 +87,12 @@ settings:
         - '<li id class>'
         - '<ol id class>'
         - '<p id class>'
+        - '<q lang class>'
         - '<section id class>'
-        - '<span aria-hidden data-ch-id data-ch-days data-ch-date data-ch-format-time data-ch-format-date data-color lang class>'
         - '<small class>'
-        - '<sup class>'
+        - '<span aria-hidden data-ch-id data-ch-days data-ch-date data-ch-format-time data-ch-format-date data-color lang class>'
         - '<strong class>'
+        - '<sup class>'
         - '<table id class>'
         - '<tbody class>'
         - '<td data-ch-id data-ch-days data-ch-date data-ch-format-time data-ch-format-date id class>'
@@ -96,10 +101,6 @@ settings:
         - '<tr data-ch-id data-ch-days data-ch-date data-ch-format-time data-ch-format-date id class>'
         - '<u class>'
         - '<ul class id role>'
-        - '<drupal-media class title>'
-        - '<drupal-entity alt class data-entity-type data-entity-uuid data-entity-embed-display data-entity-embed-display-settings data-align data-caption data-embed-button data-langcode title>'
-        - '<col width>'
-        - '<colgroup>'
     media_media:
       allow_view_mode_override: true
 image_upload:
